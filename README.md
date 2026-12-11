@@ -80,6 +80,7 @@ A curated list of awesome GitHub tools, libraries, resources, and shiny things.
 + [Pull Request Badge](https://pullrequestbadge.com/) Programatically insert badges in your pull request descriptions and then link them to anything.
 + [gh-star-history](https://github.com/ykdojo/gh-star-history) - Visualize and compare GitHub star history as interactive charts.
 + [Starboard](https://starboard.codevetter.com) - Discover relevant open-source repositories using project context, hybrid search, and inspectable repository evidence.
++ [Open Source Radar](https://tanbirramim.github.io/open-source-radar/) - Unclaimed good first issues from active GitHub repos, filterable by language and topic, refreshed every 12 hours.
 + [GitDiagram](https://gitdiagram.com) - Replace "hub" with "diagram" in any GitHub URL to get an interactive architecture diagram of the repository.
 + [Manifest API Bot](https://github.com/apps/manifest-api-bot) - GitHub App that watches the third-party APIs your code calls and opens a pull request with the fix when one of them changes.
 
